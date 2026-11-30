@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lili’s Place | Freshly Made Flavor in Bethany Beach, DE</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Shrikhand&display=swap" rel="stylesheet">
+<style>
+:root{--maize:#ffc93c;--maize-soft:#ffe39a;--ink:#12332f;--leaf:#0d5a50;--guava:#c42a4f;--paper:#fffdf6;--mist:#e4f1ec;--crust:#eda63a;--crust-d:#cf7f1d;--coffee:#321a13}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--guava);outline-offset:4px;border-radius:6px}
+.dark a:focus-visible{outline-color:var(--maize)}
+.wrap{width:min(1140px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5vw,3.4rem)}
+p{text-wrap:pretty}
+section{scroll-margin-top:1rem}
+.banner{background:var(--ink);color:#fff;font-size:.875rem;line-height:1.4;text-align:center;padding:.5rem 1rem}
+
+/* header */
+.top{background:var(--maize)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding:1.1rem 0}
+.logo{font-family:Shrikhand,Georgia,serif;font-size:1.75rem;line-height:1;text-decoration:none;color:var(--guava);white-space:nowrap}
+.logo,.top nav a{padding-block:.4rem}
+.top nav{display:flex;gap:1.75rem;align-items:center}
+.top nav a{text-decoration:none;font-weight:600}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.phone-link{font-weight:800;text-decoration:none;white-space:nowrap;padding:.4rem 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:.8rem 1.7rem;border-radius:99px;font-weight:700;font-size:1.0625rem;text-decoration:none;transition:transform .18s,background-color .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--guava);color:#fff}
+.btn-main:hover{background:#a61e40}
+.btn-line{border:2px solid var(--ink)}
+.btn-line:hover{background:var(--maize-soft)}
+
+/* hero */
+.hero{background:var(--maize);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:2.5rem 0 5.5rem}
+.hero h1{font-size:clamp(3.1rem,8vw,6.2rem);line-height:.98;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--guava);display:block}
+.hero .lead{font-size:clamp(1.15rem,2vw,1.35rem);line-height:1.5;margin:1.5rem 0 2rem;max-width:31rem;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:.9rem}
+.scene{position:relative;width:min(470px,100%);aspect-ratio:1;margin-inline:auto;container-type:inline-size}
+.plate{position:absolute;inset:3%;border-radius:50%;background:radial-gradient(circle,#fffdf6 0 54%,#dcebe5 54.4% 56%,#fffdf6 56.4% 63%,var(--leaf) 63.4% 65%,#fffdf6 65.4%)}
+.emp{position:absolute;width:46cqw;height:24cqw;border-radius:24cqw 24cqw 4cqw 4cqw;background:linear-gradient(170deg,#f8c866,var(--crust)) padding-box;border:2.6cqw dotted var(--crust-d);border-bottom:1.2cqw solid var(--crust-d)}
+.emp::after{content:"";position:absolute;width:38%;height:22%;left:18%;top:16%;border-radius:50%;background:#fbdc93;transform:rotate(-20deg);opacity:.8}
+.e1{left:17%;top:22%;transform:rotate(-16deg)}
+.e2{left:42%;top:43%;transform:rotate(12deg)}
+.arepa{position:absolute;width:31cqw;height:31cqw;left:18%;top:51%;border-radius:50%;background:radial-gradient(circle at 34% 38%,#d8973f 0 7%,transparent 8%),radial-gradient(circle at 62% 30%,#d8973f 0 5%,transparent 6%),radial-gradient(circle at 58% 64%,#d8973f 0 9%,transparent 10%),radial-gradient(circle at 32% 70%,#d8973f 0 4%,transparent 5%),radial-gradient(circle,#fbe3a4 0 58%,#efc364 70%)}
+.lf{position:absolute;width:11cqw;height:6cqw;background:var(--leaf);border-radius:0 100% 0 100%}
+.l1{left:66%;top:27%;transform:rotate(-30deg)}
+.l2{left:72%;top:33%;transform:rotate(38deg);background:#178270}
+.l3{left:51%;top:75%;transform:rotate(12deg);background:#178270}
+
+/* scallop awning */
+.awning{height:30px;margin-top:-1px;background:radial-gradient(circle at 50% 0,var(--maize) 29px,transparent 29.6px) 50% 0/60px 30px repeat-x}
+
+/* story */
+.story{padding:4.5rem 0 5.5rem}
+.story .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:3.5rem;align-items:center}
+.story h2{color:var(--leaf)}
+.story p{font-size:1.15rem;max-width:34rem}
+.story p+p{margin-top:1rem}
+
+/* menu */
+.menu .wrap{padding-bottom:6rem}
+.menu-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 3rem;margin-bottom:2.25rem}
+.menu-head p{max-width:25rem}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.1rem}
+.dish{position:relative;overflow:hidden;border-radius:26px;padding:2.2rem;min-height:290px;display:flex;flex-direction:column;justify-content:flex-end}
+.dish h3{font-size:clamp(1.75rem,3vw,2.3rem);margin-bottom:.55rem}
+.dish p{max-width:29rem}
+.dish>*{position:relative;z-index:1}
+.dish>.art{position:absolute;z-index:0}
+.sig{grid-column:span 6;background:var(--guava);color:#fff;min-height:330px}
+.sig h3{font-size:clamp(2.2rem,5vw,3.8rem);max-width:11ch}
+.sig p{font-size:1.15rem}
+.sig .art{right:5%;top:50%;width:360px;height:260px;transform:translateY(-50%);container-type:inline-size}
+.sig .emp{width:54cqw;height:28cqw;border-radius:28cqw 28cqw 5cqw 5cqw}
+.sig .e1{left:3%;top:6%}.sig .e2{left:42%;top:44%}
+.sig .arepa{left:5%;top:54%}
+.pz{background:var(--maize)}
+.pz,.sl,.sw{grid-column:span 2;min-height:330px}
+.sl{background:var(--mist)}
+.sw{background:var(--maize-soft)}
+.pie{width:200px;height:200px;right:-42px;top:-48px;border-radius:50%;border:15px solid var(--crust-d);background:radial-gradient(circle at 30% 60%,var(--guava) 0 14px,transparent 15px),radial-gradient(circle at 60% 72%,var(--guava) 0 14px,transparent 15px),radial-gradient(circle at 38% 33%,var(--guava) 0 14px,transparent 15px),radial-gradient(circle at 57% 47%,var(--leaf) 0 7px,transparent 8px),#ffe7a6}
+.bowl{width:170px;height:130px;right:26px;top:30px}
+.bowl::after{content:"";position:absolute;left:0;bottom:0;width:170px;height:82px;border-radius:12px 12px 90px 90px;background:var(--leaf)}
+.bowl i{position:absolute;border-radius:50%;background:#58a773;width:68px;height:68px;left:12px;top:16px}
+.bowl i:nth-child(2){left:58px;top:4px;background:#86c17d}
+.bowl i:nth-child(3){left:104px;top:22px;width:50px;height:50px;background:var(--guava)}
+.stack{width:165px;right:26px;top:32px}
+.stack i{display:block;height:14px;border-radius:9px;margin-top:5px;background:#3f9a68}
+.stack i:first-child{height:50px;border-radius:70px 70px 12px 12px;background:var(--crust);margin:0}
+.stack i:nth-child(3){background:var(--guava);width:92%;margin-inline:auto}
+.stack i:last-child{height:26px;border-radius:8px 8px 22px 22px;background:var(--crust)}
+
+/* coffee */
+.coffee{background:var(--coffee);color:#fff3e2;overflow:hidden}
+.coffee .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:3.5rem;align-items:center;padding:5rem 0}
+.coffee h2{color:var(--maize);margin-bottom:1.1rem}
+.coffee p{font-size:1.15rem;max-width:32rem}
+.new{display:inline-block;font-size:1rem;font-family:Figtree,sans-serif;font-weight:800;background:var(--guava);color:#fff;border-radius:99px;padding:.4rem .95rem;vertical-align:middle;transform:rotate(-5deg);line-height:1.2}
+.cup{position:relative;width:min(290px,78vw);aspect-ratio:1;margin-inline:auto;border-radius:50%;background:#f9ecd6}
+.cup::before{content:"";position:absolute;inset:17%;border-radius:50%;background:radial-gradient(circle at 42% 40%,#8b5128 0,#5f3015 56%,#48220f 100%);border:11px solid #fff;box-shadow:0 0 0 2px #e4d0ae}
+.cup::after{content:"";position:absolute;width:21%;height:13%;right:2%;top:43.5%;border-radius:0 30px 30px 0;border:10px solid #fff;border-left:0;transform:translateX(16%)}
+
+/* rewards */
+.rewards{background:var(--leaf);color:#fff}
+.rewards .wrap{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between;padding:3.75rem 0}
+.rewards p{max-width:34rem;margin-top:.6rem;font-size:1.1rem}
+.btn-y{background:var(--maize);color:var(--ink)}
+.btn-y:hover{background:var(--maize-soft)}
+
+/* contact */
+.contact{padding:6rem 0;text-align:center}
+.contact h2{color:var(--ink)}
+.contact p{max-width:33rem;margin:1rem auto 1.8rem;font-size:1.15rem}
+.big{display:inline-block;font-family:Shrikhand,Georgia,serif;font-size:clamp(2.2rem,8.2vw,5.2rem);line-height:1.15;color:var(--guava);text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:10px}
+.site{display:block;width:fit-content;max-width:100%;margin:1.4rem auto 0;padding:.5rem 0;font-weight:600;text-underline-offset:5px;overflow-wrap:anywhere}
+footer{background:var(--maize);padding:1.9rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 2rem;font-weight:500}
+
+@media(max-width:860px){
+.top nav{display:none}
+.hero .wrap,.story .wrap,.coffee .wrap{grid-template-columns:1fr;gap:2.25rem}
+.hero .wrap{padding:1.75rem 0 3.5rem}
+.scene{width:min(370px,94%)}
+.story{padding:3rem 0 4rem}
+.story .wrap{gap:1.4rem}
+.pz,.sl,.sw{grid-column:span 6;min-height:215px}
+.dish{padding:1.8rem}
+.pz p,.sl p,.sw p,.pz h3,.sl h3,.sw h3{max-width:calc(100% - 135px)}
+.bowl,.stack{transform:scale(.72);transform-origin:top right;right:16px}
+.pie{width:170px;height:170px}
+.sig{padding-top:265px}
+.sig .art{left:1.2rem;right:auto;top:26px;width:310px;max-width:calc(100% - 2.4rem);height:225px;transform:none}
+.menu .wrap{padding-bottom:4.5rem}
+.coffee .wrap{padding:4rem 0}
+.contact{padding:4.5rem 0}
+}
+@media(max-width:480px){
+.logo{font-size:1.5rem}
+.cta .btn,.rewards .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="banner">Free sample concept by Brainsmith Sitecraft. Not the official website of Lili’s Place.</div>
+
+<header class="top">
+<div class="wrap">
+<a class="logo" href="#home">Lili’s Place</a>
+<nav aria-label="Main">
+<a href="#menu">Food</a>
+<a href="#coffee">Coffee</a>
+<a href="#rewards">Rewards</a>
+<a href="#contact">Contact</a>
+</nav>
+<a class="phone-link" href="tel:+13025810533">(302) 581-0533</a>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<div>
+<h1>Freshly made <em>flavor.</em></h1>
+<p class="lead">Arepas, empanadas, pizza, salads and sandwiches with a Latin flair, from a family-owned restaurant in Bethany Beach, Delaware.</p>
+<div class="cta">
+<a class="btn btn-main" href="tel:+13025810533">Call Lili’s Place</a>
+<a class="btn btn-line" href="#menu">See the food</a>
+</div>
+</div>
+<div class="scene" aria-hidden="true">
+<div class="plate"></div>
+<div class="arepa"></div>
+<div class="emp e1"></div>
+<div class="emp e2"></div>
+<i class="lf l1"></i><i class="lf l2"></i><i class="lf l3"></i>
+</div>
+</div>
+</section>
+<div class="awning" aria-hidden="true"></div>
+
+<section class="story">
+<div class="wrap">
+<h2>Family owned, with a Latin flair.</h2>
+<div>
+<p>Some days call for an arepa. Some days call for pizza. At Lili’s Place, both belong on the same table.</p>
+<p>The food is freshly made, the family behind it owns the place, and everyone gets to order what they’re craving.</p>
+</div>
+</div>
+</section>
+
+<section class="menu" id="menu">
+<div class="wrap">
+<div class="menu-head">
+<h2>What’s good here</h2>
+<p>Want to know what’s on today? Call <a href="tel:+13025810533"><strong>(302) 581-0533</strong></a> and ask.</p>
+</div>
+<div class="grid">
+<article class="dish sig dark">
+<div class="art" aria-hidden="true"><div class="arepa"></div><div class="emp e1"></div><div class="emp e2"></div></div>
+<h3>Signature arepas &amp; empanadas</h3>
+<p>The house signatures. Warm corn arepas and golden, folded empanadas, two Latin favorites worth making the trip for.</p>
+</article>
+<article class="dish pz">
+<div class="art pie" aria-hidden="true"></div>
+<h3>Pizza</h3>
+<p>The one the whole table can agree on.</p>
+</article>
+<article class="dish sl">
+<div class="art bowl" aria-hidden="true"><i></i><i></i><i></i></div>
+<h3>Salads</h3>
+<p>Something crisp and fresh for a beach-town day.</p>
+</article>
+<article class="dish sw">
+<div class="art stack" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<h3>Sandwiches</h3>
+<p>Simple, satisfying and freshly made.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="coffee dark" id="coffee">
+<div class="wrap">
+<div class="cup" aria-hidden="true"></div>
+<div>
+<h2>Colombian coffee <span class="new">New!</span></h2>
+<p>There’s now Colombian coffee at Lili’s Place. Have a cup alongside an empanada, or let it be the reason you stop in.</p>
+</div>
+</div>
+</section>
+
+<section class="rewards dark" id="rewards">
+<div class="wrap">
+<div>
+<h2>Lili’s Rewards</h2>
+<p>Love coming back? Ask about Lili’s Rewards next time you call or visit.</p>
+</div>
+<a class="btn btn-y" href="tel:+13025810533">Call to ask</a>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>Hungry? Give us a call.</h2>
+<p>For today’s menu, hours or directions in Bethany Beach, the phone is the quickest way to reach us.</p>
+<a class="big" href="tel:+13025810533">(302) 581-0533</a>
+<a class="site" href="https://andrewmandujano.wordpress.com/">andrewmandujano.wordpress.com</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span class="logo">Lili’s Place</span>
+<span>Freshly made flavor in Bethany Beach, Delaware</span>
+</div>
+</footer>
+</body>
+</html>
