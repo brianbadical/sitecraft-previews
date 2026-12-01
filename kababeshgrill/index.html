@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kababesh Grill | Indian Pakistani Cuisine, Overland Park, Kansas</title>
+<meta name="description" content="Kababesh Grill Indian Pakistani Cuisine Overland Park Kansas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+:root{--turmeric:#f4b223;--ink:#102c2b;--peacock:#0d4543;--deep:#0a3331;--chili:#a81f2b;--paper:#fff;--mist:#e9f1ee;--soft:#3d5654}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Mukta,system-ui,sans-serif;font-size:1.125rem;line-height:1.6;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dark a:focus-visible{outline-color:var(--turmeric)}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(2.2rem,5.5vw,3.6rem)}
+.wrap{width:min(1140px,100% - 2.5rem);margin-inline:auto}
+.banner{background:var(--ink);color:#fff;text-align:center;font-size:.9rem;line-height:1.4;padding:.5rem 1rem}
+.top{background:var(--turmeric)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0}
+.logo{font-family:"Rozha One",Georgia,serif;font-size:1.65rem;line-height:1;text-decoration:none;white-space:nowrap}
+.links{display:flex;align-items:center;gap:1.75rem}
+.links a{text-decoration:none;font-weight:500;padding:.5rem 0}
+.links a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center;padding:3rem 0 6.5rem}
+.hero h1{font-size:clamp(2.9rem,6.6vw,5.4rem);line-height:.99}
+.hero p{font-size:1.25rem;max-width:31rem;margin:1.4rem 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:1.125rem;line-height:1.25;padding:1rem 1.6rem;border-radius:8px;text-align:center;border:2px solid transparent;transition:background .2s,color .2s}
+.btn.red{background:var(--chili);color:#fff}
+.btn.red:hover{background:#85141f}
+.btn.line{border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.btn.gold{background:var(--turmeric);color:var(--ink)}
+.btn.gold:hover{background:#ffc94f}
+.btn.pale{border-color:#fff;color:#fff}
+.btn.pale:hover{background:#fff;color:var(--ink)}
+/* spice tin */
+.tinbox{width:100%;max-width:490px;margin-inline:auto}
+.tin{position:relative;width:100%;aspect-ratio:1;border-radius:50%;background:conic-gradient(from 30deg,#dfe5e5,#a7b3b3,#eef2f2,#95a2a2,#dde3e3,#aab6b6,#f1f4f4,#9ba7a7,#dfe5e5);box-shadow:0 26px 46px -14px rgba(82,48,0,.55)}
+.tin::before{content:"";position:absolute;inset:3.2%;border-radius:50%;background:radial-gradient(circle at 42% 36%,#758382,#465554 75%);box-shadow:inset 0 10px 26px rgba(0,0,0,.5)}
+.tin i{position:absolute;width:28%;height:28%;border-radius:50%;border:clamp(4px,.6vw,7px) solid #cfd7d7;background-color:var(--c);background-image:radial-gradient(circle at 36% 30%,rgba(255,255,255,.34),transparent 46%),radial-gradient(circle at 66% 72%,rgba(0,0,0,.34),transparent 60%),radial-gradient(rgba(0,0,0,.2) 1px,transparent 1.4px);background-size:100% 100%,100% 100%,6px 6px;box-shadow:0 4px 9px rgba(0,0,0,.45),inset 0 3px 8px rgba(0,0,0,.4)}
+.tin i:nth-child(1){left:36%;top:36%;--c:#eda413}
+.tin i:nth-child(2){left:36%;top:5%;--c:#b3202b}
+.tin i:nth-child(3){left:62.8%;top:20.5%;--c:#8a5a2e}
+.tin i:nth-child(4){left:62.8%;top:51.5%;--c:#7f9850}
+.tin i:nth-child(5){left:36%;top:67%;--c:#d9601a}
+.tin i:nth-child(6){left:9.2%;top:51.5%;--c:#c8a566}
+.tin i:nth-child(7){left:9.2%;top:20.5%;--c:#35251f}
+/* scalloped edge */
+.scallop{height:24px;margin-top:-24px;background:radial-gradient(circle at 24px 24px,var(--deep) 23.5px,transparent 24px) 0 0/48px 24px repeat-x}
+.story{background:var(--deep);color:#fff;padding:5rem 0 6rem}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.story h2{color:var(--turmeric)}
+.story p+p{margin-top:1.1rem}
+.story p{max-width:34rem;color:#e6f0ee;font-size:1.2rem}
+.meal{padding:6rem 0}
+.meal h2{max-width:15em}
+.rows{margin-top:2.75rem;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:5.5rem 1fr 1.15fr;gap:2rem;align-items:center;padding:1.75rem 0;border-bottom:2px solid var(--ink)}
+.row h3{font-size:clamp(1.75rem,3.4vw,2.5rem)}
+.row p{color:var(--soft);max-width:34rem}
+.arch{width:72px;height:86px;border-radius:50% 50% 6px 6px/44% 44% 6px 6px;background:var(--c);position:relative}
+.arch::after{content:"";position:absolute;left:50%;bottom:16px;width:28px;height:28px;margin-left:-14px;background:var(--d);border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.places{background:var(--mist);padding:6rem 0}
+.pg{display:grid;grid-template-columns:1.6fr 1fr;gap:1.5rem;margin-top:2.5rem}
+.place{border-radius:14px;padding:2.5rem}
+.place.main{background:var(--chili);color:#fff}
+.place.side{background:#fff}
+.place h3{font-size:clamp(2rem,4.2vw,3rem)}
+.place.side h3{font-size:clamp(1.8rem,3vw,2.2rem)}
+.place p{margin-top:1rem;max-width:30rem}
+.place .adr{font-size:1.4rem;font-weight:700;line-height:1.35}
+.place .btn{margin-top:1.75rem}
+.place.side p{color:var(--soft)}
+.contact{background:var(--peacock);color:#fff;padding:6rem 0;text-align:center}
+.contact p{max-width:34rem;margin:1.1rem auto 1.5rem;font-size:1.2rem;color:#e6f0ee}
+.big{display:inline-block;font-family:"Rozha One",Georgia,serif;font-size:clamp(2.6rem,9.5vw,6.2rem);line-height:1.1;color:var(--turmeric);text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:10px}
+.contact .btns{justify-content:center;margin-top:2rem}
+footer{background:var(--ink);color:#dbe7e5;padding:2rem 0;font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem}
+@media(max-width:860px){
+.hero{grid-template-columns:1fr;gap:2.75rem;padding:1.5rem 0 5rem}
+.tinbox{max-width:370px}
+.links a:not(.call){display:none}
+.links .call{font-weight:700}
+.story .wrap,.pg{grid-template-columns:1fr;gap:1.5rem}
+.story,.meal,.places,.contact{padding:4rem 0}
+.row{grid-template-columns:4.5rem 1fr;gap:.6rem 1.25rem}
+.row p{grid-column:2}
+.arch{width:60px;height:72px}
+.arch::after{width:24px;height:24px;margin-left:-12px;bottom:13px}
+.row .arch{grid-row:1/span 2;align-self:start}
+}
+@media(max-width:480px){
+.logo{font-size:1.4rem}
+.links a{font-size:1rem;white-space:nowrap}
+.btns .btn{width:100%}
+.place{padding:1.75rem 1.5rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="banner">Free sample concept by Brainsmith Sitecraft. Not the official website of Kababesh Grill.</div>
+
+<header class="top" id="top">
+<div class="wrap">
+<nav class="nav" aria-label="Main">
+<a class="logo" href="#top">Kababesh Grill</a>
+<div class="links">
+<a href="#meal">The meal</a>
+<a href="#places">Locations</a>
+<a class="call" href="tel:+19136961101">(913) 696-1101</a>
+</div>
+</nav>
+<div class="hero">
+<div>
+<h1>Indian Pakistani cuisine in Overland Park</h1>
+<p>Big flavor, warm spice and a table to share it around. Kababesh Grill is open for dine in on W 119th Street.</p>
+<div class="btns">
+<a class="btn red" href="tel:+19136961101">Call (913) 696-1101</a>
+<a class="btn line" href="#places">Find us</a>
+</div>
+</div>
+<div class="tinbox"><div class="tin" role="img" aria-label="Illustration of a round spice tin with seven bowls of colorful spices"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+</div>
+<div class="scallop" aria-hidden="true"></div>
+</header>
+
+<main>
+<section class="story dark">
+<div class="wrap">
+<h2>It starts with the spice tin</h2>
+<div>
+<p>In kitchens across India and Pakistan, a round tin of spices sits within easy reach of the stove. A pinch of one, a spoonful of another, and an everyday meal becomes something to look forward to.</p>
+<p>That is the cooking Kababesh Grill brings to Overland Park. Come with family, bring a friend who has never tried it, or settle in with an old favorite.</p>
+</div>
+</div>
+</section>
+
+<section class="meal" id="meal">
+<div class="wrap">
+<h2>Come hungry and take your time</h2>
+<div class="rows">
+<div class="row"><span class="arch" style="--c:#f4b223;--d:#a81f2b" aria-hidden="true"></span><h3>Impressive starters</h3><p>Begin with something for the middle of the table. Passing plates around is half the fun.</p></div>
+<div class="row"><span class="arch" style="--c:#0d4543;--d:#f4b223" aria-hidden="true"></span><h3>Fresh &amp; delicious</h3><p>Like it mild, or like it hot? Tell us what you enjoy and ask what might suit you.</p></div>
+<div class="row"><span class="arch" style="--c:#a81f2b;--d:#f4b223" aria-hidden="true"></span><h3>Today's chef's choice</h3><p>Can't decide? Ask about the chef's choice today and let the kitchen make it easy.</p></div>
+</div>
+</div>
+</section>
+
+<section class="places" id="places">
+<div class="wrap">
+<h2>Where to find us</h2>
+<div class="pg">
+<div class="place main dark">
+<h3>Overland Park, Kansas</h3>
+<p class="adr">10142 W 119th Street</p>
+<p>Open for dine in. Call before you head over and we can answer any questions.</p>
+<a class="btn gold" href="tel:+19136961101">Call (913) 696-1101</a>
+</div>
+<div class="place side">
+<h3>Kirksville, Missouri</h3>
+<p>Our new location. Visit our website for the latest news.</p>
+<a class="btn line" href="https://www.kababeshgrill.com/">See the latest</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact dark" id="contact">
+<div class="wrap">
+<h2>What sounds good tonight?</h2>
+<p>Questions about the menu or planning a visit? Give us a call.</p>
+<a class="big" href="tel:+19136961101">(913) 696-1101</a>
+<div class="btns"><a class="btn pale" href="https://www.kababeshgrill.com/">Visit kababeshgrill.com</a></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span>Kababesh Grill, Indian Pakistani Cuisine</span>
+<span>Overland Park, Kansas</span>
+</div>
+</footer>
+</body>
+</html>
