@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Shaffer's Custom Tailors | New Jersey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213a;--navy2:#1d2d4d;--cream:#f7f1e6;--paper:#fffaf2;--brass:#b8893b;--brass2:#d9b06a;--ink:#22252b;--muted:#5b5f68}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.65}
+a{color:inherit}
+.banner{background:#0c1426;color:#e9dfcc;font-size:13px;text-align:center;padding:8px 14px;letter-spacing:.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header.nav{background:var(--navy);color:var(--cream);border-bottom:1px solid rgba(217,176,106,.25)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px;gap:16px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:700;letter-spacing:.02em;text-decoration:none;line-height:1}
+.logo small{display:block;font-family:Inter,sans-serif;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--brass2);font-weight:600;margin-top:5px}
+.nav-call{text-decoration:none;border:1px solid var(--brass2);color:var(--brass2);padding:9px 16px;border-radius:40px;font-weight:600;font-size:15px;white-space:nowrap}
+.nav-call:hover{background:var(--brass2);color:var(--navy)}
+.hero{background:radial-gradient(circle at 85% 20%,#2a3d63 0,transparent 55%),linear-gradient(160deg,var(--navy) 0,#0f1930 100%);color:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-top:90px;padding-bottom:110px}
+.eyebrow{display:inline-block;color:var(--brass2);font-size:13px;letter-spacing:.28em;text-transform:uppercase;font-weight:600;margin-bottom:18px}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(44px,7vw,78px);line-height:1.02;margin-bottom:22px}
+.hero h1 em{color:var(--brass2);font-style:italic}
+.hero p{font-size:19px;color:#d8d2c5;max-width:520px;margin-bottom:34px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;text-decoration:none;padding:15px 28px;border-radius:44px;font-weight:600;font-size:16px}
+.btn-gold{background:var(--brass2);color:var(--navy)}
+.btn-gold:hover{background:#e7c385}
+.btn-line{border:1px solid rgba(247,241,230,.5);color:var(--cream)}
+.btn-line:hover{border-color:var(--cream)}
+/* CSS jacket emblem */
+.emblem{position:relative;width:min(340px,80vw);aspect-ratio:1;margin:0 auto;border-radius:50%;border:1px dashed rgba(217,176,106,.55);display:grid;place-items:center}
+.emblem:before{content:"";position:absolute;inset:22px;border-radius:50%;border:1px solid rgba(217,176,106,.25)}
+.jacket{position:relative;width:52%;height:62%;background:linear-gradient(90deg,#24365a 0,#2f4470 50%,#24365a 100%);clip-path:polygon(20% 0,80% 0,100% 18%,100% 100%,0 100%,0 18%);border-radius:4px}
+.jacket:before{content:"";position:absolute;left:50%;top:0;width:44%;height:52%;transform:translateX(-50%);background:var(--cream);clip-path:polygon(0 0,100% 0,50% 100%)}
+.jacket:after{content:"";position:absolute;left:50%;top:60%;width:9px;height:9px;border-radius:50%;background:var(--brass2);transform:translateX(-50%);box-shadow:0 22px 0 var(--brass2)}
+.lapel{position:absolute;top:0;width:30%;height:56%;background:#1a2846;z-index:1}
+.lapel.l{left:20%;clip-path:polygon(0 0,100% 0,100% 100%,30% 45%)}
+.lapel.r{right:20%;clip-path:polygon(0 0,100% 0,70% 45%,0 100%)}
+.tape{height:26px;background:repeating-linear-gradient(90deg,var(--brass2) 0 2px,transparent 2px 12px),linear-gradient(#f0d9a4,#e2bf78);background-size:auto 11px,auto;background-repeat:repeat-x;border-top:1px solid #a87b30;border-bottom:1px solid #a87b30}
+section{padding:90px 0}
+.sec-head{max-width:640px;margin-bottom:46px}
+.sec-head .eyebrow{color:var(--brass)}
+h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(34px,5vw,50px);line-height:1.1;color:var(--navy);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid #ece2cf;border-radius:16px;padding:32px 28px;position:relative}
+.card:before{content:"";position:absolute;left:28px;right:28px;top:0;height:3px;background:repeating-linear-gradient(90deg,var(--brass) 0 10px,transparent 10px 16px)}
+.icon{width:52px;height:52px;border-radius:50%;background:var(--cream);border:1px solid #e4d3b0;display:grid;place-items:center;margin-bottom:18px;font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:700;color:var(--brass)}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:27px;color:var(--navy);margin-bottom:8px;font-weight:600}
+.card p{color:var(--muted);font-size:16px}
+.craft{background:var(--cream)}
+.craft .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sw{aspect-ratio:1;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.s1{background:repeating-linear-gradient(45deg,#1d2d4d 0 6px,#24375c 6px 12px)}
+.s2{background:repeating-linear-gradient(90deg,#6b5a43 0 3px,#7d6a50 3px 6px),#6b5a43}
+.s3{background:linear-gradient(90deg,transparent 48%,rgba(255,255,255,.35) 48% 52%,transparent 52%),linear-gradient(transparent 48%,rgba(255,255,255,.35) 48% 52%,transparent 52%),#3b3f47;background-size:26px 26px}
+.s4{background:repeating-linear-gradient(-45deg,#c9b48a 0 5px,#d8c59e 5px 10px)}
+.s5{background:repeating-linear-gradient(90deg,#14213a 0 14px,#b8893b 14px 15px)}
+.s6{background:radial-gradient(#8a2f2f 25%,transparent 26%) 0 0/14px 14px,#6e2222}
+.steps{list-style:none;counter-reset:s;margin-top:26px}
+.steps li{counter-increment:s;position:relative;padding:0 0 20px 58px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--brass2);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:21px}
+.steps strong{display:block;color:var(--navy);font-size:17.5px}
+.steps span{color:var(--muted);font-size:16px}
+.quote{background:var(--navy);color:var(--cream);text-align:center}
+.quote blockquote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(28px,4.5vw,42px);line-height:1.25;max-width:820px;margin:0 auto}
+.quote .rule{width:80px;height:2px;background:var(--brass2);margin:28px auto 0}
+.contact .box{background:#fff;border:1px solid #ece2cf;border-radius:22px;padding:56px 40px;text-align:center;max-width:780px;margin:0 auto;box-shadow:0 20px 50px -30px rgba(20,33,58,.35)}
+.contact .box p{color:var(--muted);font-size:18px;max-width:520px;margin:0 auto 30px}
+.phone{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(36px,6vw,54px);font-weight:700;color:var(--navy);text-decoration:none;margin-bottom:24px}
+.phone:hover{color:var(--brass)}
+.contact .btns{justify-content:center}
+.btn-navy{background:var(--navy);color:var(--cream)}
+.btn-outline{border:1px solid var(--navy);color:var(--navy)}
+footer{background:#0c1426;color:#a9a497;text-align:center;padding:34px 20px;font-size:14px}
+footer strong{color:var(--cream);font-family:"Cormorant Garamond",serif;font-size:22px;display:block;margin-bottom:4px}
+@media(max-width:860px){
+.hero .wrap,.craft .wrap{grid-template-columns:1fr}
+.hero .wrap{padding-top:60px;padding-bottom:70px;gap:40px}
+.emblem{width:min(260px,70vw)}
+.cards{grid-template-columns:1fr}
+section{padding:66px 0}
+}
+@media(max-width:480px){
+.logo{font-size:25px}
+.nav-call{padding:8px 12px;font-size:14px}
+.btn{width:100%;text-align:center}
+.contact .box{padding:40px 22px}
+}
+</style>
+</head>
+<body>
+<div class="banner">Free sample concept by Brainsmith Sitecraft. Not the official website of Shaffer's.</div>
+
+<header class="nav">
+<div class="wrap">
+<a class="logo" href="#top">Shaffer's<small>Custom Tailors</small></a>
+<a class="nav-call" href="tel:+16097711175">Call (609) 771-1175</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+<div class="wrap">
+<div>
+<span class="eyebrow">Custom Tailors &middot; New Jersey</span>
+<h1>Clothing that fits <em>you</em>, not the other way around.</h1>
+<p>At Shaffer's, tailoring is personal. Bring us your goals for a garment and we'll work with you to get the fit, comfort and finish just right.</p>
+<div class="btns">
+<a class="btn btn-gold" href="tel:+16097711175">Call to talk with a tailor</a>
+<a class="btn btn-line" href="#approach">How it works</a>
+</div>
+</div>
+<div class="emblem" aria-hidden="true"><div class="jacket"><span class="lapel l"></span><span class="lapel r"></span></div></div>
+</div>
+</section>
+<div class="tape" aria-hidden="true"></div>
+
+<section>
+<div class="wrap">
+<div class="sec-head">
+<span class="eyebrow">Why a tailor</span>
+<h2>The difference is in the details</h2>
+<p>Off-the-rack clothing is made for an average body. A good tailor makes it made for yours.</p>
+</div>
+<div class="cards">
+<div class="card"><div class="icon">I</div><h3>Personal fit</h3><p>Every body is different. Careful measuring and fitting help a garment sit the way it should, wherever you wear it.</p></div>
+<div class="card"><div class="icon">II</div><h3>Careful handwork</h3><p>Tailoring rewards patience. Seams, hems and finishing details are treated with the attention good clothing deserves.</p></div>
+<div class="card"><div class="icon">III</div><h3>Honest advice</h3><p>Not sure what's possible? Ask. A conversation with your tailor is the best way to find the right approach for your garment.</p></div>
+</div>
+</div>
+</section>
+
+<section class="craft" id="approach">
+<div class="wrap">
+<div class="swatches" aria-hidden="true">
+<div class="sw s1"></div><div class="sw s2"></div><div class="sw s3"></div>
+<div class="sw s4"></div><div class="sw s5"></div><div class="sw s6"></div>
+</div>
+<div>
+<span class="eyebrow" style="color:var(--brass)">The approach</span>
+<h2>Simple, personal, unhurried</h2>
+<ol class="steps">
+<li><strong>Give us a call</strong><span>Tell us what you have in mind and ask any questions you have.</span></li>
+<li><strong>Talk it through</strong><span>Share how you want the garment to look and feel.</span></li>
+<li><strong>Fit and refine</strong><span>Measurements and fittings guide the work toward the right result.</span></li>
+<li><strong>Wear it with confidence</strong><span>Leave with clothing that feels like it was meant for you.</span></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="quote">
+<div class="wrap">
+<blockquote>&ldquo;Well-fitted clothing is one of the simplest ways to look and feel your best.&rdquo;</blockquote>
+<div class="rule"></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="box">
+<span class="eyebrow" style="color:var(--brass)">Get in touch</span>
+<h2>Let's talk about your fit</h2>
+<p>The easiest way to get started with Shaffer's Custom Tailors is a quick phone call.</p>
+<a class="phone" href="tel:+16097711175">(609) 771-1175</a>
+<div class="btns">
+<a class="btn btn-navy" href="tel:+16097711175">Call now</a>
+<a class="btn btn-outline" href="https://shaffersclothing.com/">Visit shaffersclothing.com</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>Shaffer's Custom Tailors</strong>
+New Jersey &middot; <a href="tel:+16097711175">(609) 771-1175</a><br>
+<span style="font-size:12.5px">Free sample concept by Brainsmith Sitecraft. Not the official website of Shaffer's.</span>
+</footer>
+</body>
+</html>
