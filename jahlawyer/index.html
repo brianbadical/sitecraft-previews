@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>James A. Harris, Attorney | Kentucky</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#14233b;--navy2:#1d3254;--brass:#b8914a;--brass2:#d9b878;--cream:#f7f3ea;--ink:#1f2633;--muted:#4c5566}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:var(--cream);font-size:18px;line-height:1.65}
+a{color:inherit}
+.banner{background:#0b1424;color:#e9e3d6;font-size:14px;text-align:center;padding:8px 16px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header.nav{background:var(--navy);color:#fff;border-bottom:1px solid rgba(217,184,120,.25)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:42px;height:42px;border:2px solid var(--brass2);display:grid;place-items:center;font-family:'Libre Baskerville',serif;font-weight:700;color:var(--brass2);font-size:15px;letter-spacing:1px}
+.brand span{font-family:'Libre Baskerville',serif;font-size:18px}
+.nav-call{text-decoration:none;color:var(--navy);background:var(--brass2);padding:10px 18px;border-radius:4px;font-weight:700;font-size:16px}
+.nav-call:hover{background:#e8cc94}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:-120px;width:460px;height:460px;border:1px solid rgba(217,184,120,.25);border-radius:50%}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:300px;height:300px;border:1px solid rgba(217,184,120,.18);border-radius:50%}
+.hero .wrap{padding-top:96px;padding-bottom:104px;position:relative;z-index:1}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:14px;color:var(--brass2);font-weight:700;margin-bottom:18px}
+.hero h1{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(34px,6vw,60px);line-height:1.15;max-width:780px}
+.hero h1 em{color:var(--brass2)}
+.hero p.lead{font-size:clamp(18px,2.2vw,21px);color:#d8dde7;max-width:620px;margin:24px 0 36px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;padding:15px 28px;border-radius:4px;font-weight:700;font-size:17px}
+.btn.primary{background:var(--brass2);color:var(--navy)}
+.btn.primary:hover{background:#e8cc94}
+.btn.ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.07)}
+.rule{height:6px;background:linear-gradient(90deg,var(--brass) 0,var(--brass2) 50%,var(--brass) 100%)}
+section{padding:84px 0}
+h2{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.2;color:var(--navy);margin-bottom:14px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid #e6dfcf;border-top:4px solid var(--brass);padding:32px 28px;border-radius:4px}
+.card .num{font-family:'Libre Baskerville',serif;color:var(--brass);font-size:28px;margin-bottom:10px}
+.card h3{font-family:'Libre Baskerville',serif;font-size:20px;color:var(--navy);margin-bottom:10px;font-weight:700}
+.card p{color:var(--muted);font-size:17px}
+.split{background:#fff}
+.split .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.quote{background:var(--navy);color:#fff;padding:44px 40px;border-radius:4px;position:relative}
+.quote:before{content:"\201C";font-family:'Libre Baskerville',serif;font-size:110px;line-height:1;color:var(--brass2);position:absolute;top:8px;left:24px;opacity:.6}
+.quote p{font-family:'Libre Baskerville',serif;font-style:italic;font-size:21px;line-height:1.55;padding-top:40px}
+.list{list-style:none;margin-top:18px}
+.list li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid #eee6d6}
+.list li:before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border:2px solid var(--brass);transform:rotate(45deg)}
+.contact{background:var(--navy);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact .sub{color:#cfd6e2;margin:0 auto 36px}
+.phone{display:inline-block;font-family:'Libre Baskerville',serif;font-size:clamp(30px,5vw,46px);color:var(--brass2);text-decoration:none;margin-bottom:28px;border-bottom:2px solid transparent}
+.phone:hover{border-bottom-color:var(--brass2)}
+.contact .btns{justify-content:center}
+.contact small{display:block;margin-top:34px;color:#aab4c5;font-size:14px;max-width:640px;margin-left:auto;margin-right:auto}
+footer{background:#0b1424;color:#aab4c5;text-align:center;padding:26px 16px;font-size:14px}
+@media (max-width:860px){
+.grid{grid-template-columns:1fr}
+.split .wrap{grid-template-columns:1fr;gap:36px}
+section{padding:64px 0}
+.hero .wrap{padding-top:64px;padding-bottom:72px}
+}
+@media (max-width:480px){
+.brand span{font-size:16px}
+.btn{width:100%;text-align:center}
+.quote{padding:36px 26px}
+}
+</style>
+</head>
+<body>
+<div class="banner">Free sample concept by Brainsmith Sitecraft. Not the official website of James A. Harris, Attorney.</div>
+
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="#top"><div class="mark">JAH</div><span>James A. Harris, Attorney</span></a>
+<a class="nav-call" href="tel:+12704435400">Call (270) 443-5400</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div class="eyebrow">Attorney &middot; Kentucky</div>
+<h1>Clear legal guidance, <em>straight from your attorney.</em></h1>
+<p class="lead">When a legal question is weighing on you, it helps to talk with someone who will listen carefully and explain your options in plain English. Call James A. Harris to start the conversation.</p>
+<div class="btns">
+<a class="btn primary" href="tel:+12704435400">Call (270) 443-5400</a>
+<a class="btn ghost" href="#approach">How it works</a>
+</div>
+</div>
+</section>
+<div class="rule"></div>
+
+<section id="approach">
+<div class="wrap">
+<h2>What to expect</h2>
+<p class="sub">Legal matters can feel overwhelming. A simple, honest process helps you know where you stand.</p>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Reach out</h3><p>Pick up the phone and call the office. Share a short overview of what is going on and what you hope to get resolved.</p></div>
+<div class="card"><div class="num">02</div><h3>Talk it through</h3><p>Discuss the facts of your situation, ask your questions, and get a clearer picture of how the law may apply.</p></div>
+<div class="card"><div class="num">03</div><h3>Decide next steps</h3><p>Understand your options so you can choose a path forward with confidence and know what comes next.</p></div>
+</div>
+</div>
+</section>
+
+<section class="split">
+<div class="wrap">
+<div>
+<h2>Working with an attorney who works with you</h2>
+<p style="color:var(--muted)">Good legal help starts with good communication. You deserve to understand your matter and to feel heard along the way.</p>
+<ul class="list">
+<li>Careful attention to the details of your situation</li>
+<li>Plain-language explanations, not legal jargon</li>
+<li>Honest conversation about your options</li>
+<li>Respect for your time and your privacy</li>
+</ul>
+</div>
+<div class="quote"><p>Every legal matter is personal. The first step is simply a conversation about what you are facing.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="sub">Have a legal question in Kentucky? Call the office of James A. Harris to talk about your situation.</p>
+<a class="phone" href="tel:+12704435400">(270) 443-5400</a>
+<div class="btns">
+<a class="btn primary" href="tel:+12704435400">Call now</a>
+<a class="btn ghost" href="https://www.jahlawyer.com/">Visit jahlawyer.com</a>
+</div>
+<small>The information on this page is general and is not legal advice. Contacting the office does not by itself create an attorney-client relationship.</small>
+</div>
+</section>
+</main>
+
+<footer>&copy; James A. Harris, Attorney &middot; Kentucky &middot; Sample concept by Brainsmith Sitecraft</footer>
+</body>
+</html>
